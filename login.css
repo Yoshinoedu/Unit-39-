@@ -1,0 +1,19 @@
+
+*{box-sizing:border-box}
+body{margin:0;color:#183d32;background:linear-gradient(145deg,#f7fcf7,#e4f5e6);font-family:"Segoe UI","Yu Gothic",sans-serif;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:22px}
+
+main{width:min(100%,420px);background:white;text-align:center;border-radius:28px;box-shadow:0 12px 55px #22513b12;border:1px solid #d5e9db;padding:35px clamp(18px,6vw,39px) 20px}
+
+img{height:108px;max-width:100%;object-fit:contain}
+h1{letter-spacing:-1px;font:900 33px "Trebuchet MS",sans-serif;margin:10px 0 6px;color:#138052}
+p{margin:0;color:#44675b;font-weight:600}
+form{margin-top:29px;text-align:left}
+label{font-weight:700;font-size:15px}
+input,button{font:inherit;width:100%;border-radius:14px;min-height:54px}
+input{margin:9px 0 18px;border:2px solid #d1e4d9;font-size:24px;text-align:center;letter-spacing:8px;color:#183d32;background:#fbfdfb}
+button{background:#138451;color:white;font-weight:700;border:none;box-shadow:0 4px #09683d;cursor:pointer}
+button:disabled{opacity:.65}
+input:focus-visible,button:focus-visible{outline:3px solid #f3ba50;outline-offset:2px}
+#message{min-height:28px;margin:15px 0 0;text-align:center;font-size:14px;color:#9f3620}
+
+#lock{width:min(100%,420px)}#lock main{width:100%;margin:0}

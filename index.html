@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoshilinguo | Lesson 39</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon.png">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./login.css" id="login-style">
+</head><body><div id="lock"><main><img src="./assets/apple.webp" alt="ヨシリンゴ"><h1>Yoshilinguo</h1><p>Lesson 39　前置詞①</p>
+<form id="gate"><label for="pass">授業用パスワード</label><input type="password" id="pass" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}" title="半角数字4桁" required aria-describedby="message"><button id="enter">学習をはじめる</button><p id="message" role="alert"></p></form><noscript>JavaScriptを有効にしてください。</noscript></main>
+</div>
+<div id="site" hidden>
+<header><div class="wrap"><button class="brand" onclick="go('home')"><img id="logo" alt="">Yoshilinguo</button><nav id="nav"></nav><span class="xp" id="xp"></span></div></header><main id="app"></main>
+</div>
+<script src="./lesson39.js"></script>
+<script src="./app.js"></script>
+<script src="./login.js"></script>
+<script>
+if(typeof lessonData==='undefined'||typeof openLesson!=='function'||!window.lessonReady){
+ document.getElementById('enter').disabled=true;
+ document.getElementById('message').textContent='教材を読み込めません。index.html と同じ場所に lesson39.js、app.js、login.js があるか確認してください。';
+}
+</script></body></html>

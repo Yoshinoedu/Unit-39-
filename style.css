@@ -1,0 +1,168 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#f7faf6;color:#203b36;font-family:"Segoe UI","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.65}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;font-weight:700;transition:.15s}
+button:hover{filter:brightness(.95);transform:translateY(-1px)}
+button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e9a326;outline-offset:3px}
+button:disabled{cursor:default;opacity:.6;transform:none}
+header{background:white;border-bottom:1px solid #e1e9e1}
+.wrap,main{width:min(1112px,92%);margin:auto}
+.wrap,.flex,nav,.brand,.nav,.xp,.btn,.mini,.row,.tile,.stack,.scores,.actions{display:flex;align-items:center}
+.wrap{height:82px;justify-content:space-between}
+.brand{font:900 28px/1.1 'Trebuchet MS',sans-serif;letter-spacing:-1.1px;color:#178455;padding:0;gap:8px}
+.brand img{height:46px}
+nav{gap:12px}
+.nav,.xp,.mini,.btn{gap:8px;justify-content:center}
+.nav{font-size:15px;padding:11px 17px;border-radius:14px;color:#63746e}
+.nav.active{color:#127b4c;background:#e4f6e9}
+.xp{font-size:17px;color:#926015;background:#fff6d9;padding:6px 15px;border-radius:24px;font-weight:800}
+.ico{width:23px;height:23px;flex-shrink:0;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.xp svg{fill:#ffc438;stroke:#e59c16}
+main{padding:35px 0 70px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#e0f6e7,#e4f7d9 64%,#d1f1de);border:1px solid #c2e6cc;border-radius:30px;isolation:isolate;padding:37px 5%;min-height:305px}
+.hero>*{position:relative}
+.hero .scene{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hill{position:absolute;border-radius:100% 100% 0 0;background:#b9e5bd;width:70%;height:79%;right:-18%;bottom:-38%;transform:rotate(-8deg)}
+.hill.two{right:8%;bottom:-60%;transform:rotate(7deg);background:#a9dfb8;width:56%}
+.mas{position:absolute;right:19%;bottom:15%;width:22%;filter:drop-shadow(0 11px 0 #295d351a);transform:rotate(-8deg)}
+.mas.b{right:5%;bottom:12%;width:15%;transform:rotate(8deg)}
+.spark{position:absolute;font-style:normal;font-size:37px;color:#ffb52e;right:10%;top:14%}
+.spark.s2{top:52%;right:43%;font-size:29px}
+.spark.s3{top:14%;right:36%;font-size:23px;color:#fff}
+.eyebrow{font-weight:850;letter-spacing:2px;font-size:15px;color:#178455}
+.hero h1{font-size:clamp(40px,4.4vw,58px);letter-spacing:1px;line-height:1.25;margin:8px 0 9px;color:#143e30}
+.hero p{font-size:17px;font-weight:600;color:#406753;margin:0 0 26px}
+.btn{background:#128451;color:white;font-size:16px;border-radius:14px;padding:13px 24px;box-shadow:0 4px #09673e;min-height:50px}
+.btn.light,.mini{background:#f0f5f1;color:#2c5548;box-shadow:none}
+.mini{border-radius:12px;padding:9px 14px;font-size:15px}
+.grid{display:grid;grid-template-columns:1.92fr 1fr;gap:30px;margin:31px 0}
+.flex,.row{justify-content:space-between;gap:14px}
+h2,h1,h3,p{margin:0}
+h2{font-size:23px;margin:0 0 16px}
+h3{font-size:19px}
+.muted,small{color:#657970;font-size:14px}
+.card,.tile{background:#fff;border:1px solid #dce7df;box-shadow:0 3px #e8eee9;border-radius:21px}
+.tile{width:100%;padding:19px 22px;text-align:left;gap:19px;margin:0 0 15px;min-height:108px}
+.tile:hover{border-color:#8ccbb0}
+.badge{width:63px;height:63px;border-radius:18px;display:grid;place-items:center;flex:none;color:#11865b;background:#dff7e9}
+.badge svg{width:33px;height:33px}
+.blue{color:#3177cc;background:#e4efff}
+.orange{background:#fff0d8;color:#df851d}
+.purple{background:#f1e6ff;color:#8551b2}
+.tile strong{display:block;font-size:20px}
+.tile small{display:block;font-weight:500;font-size:15px}
+.grow{flex:1}
+.tile .num{min-width:65px;text-align:center;font-size:14px;color:#607669}
+.meter{height:7px;background:#e8f0ec;border-radius:10px;overflow:hidden;margin:6px 0}
+.meter i{background:#33b976;display:block;height:100%;border-radius:10px}
+.card{padding:25px;margin-bottom:19px}
+.ring{display:grid;place-items:center;width:103px;height:103px;background:conic-gradient(#2ab277 var(--p),#edf2ee 0);border-radius:100%;flex:none}
+.ring b{background:white;border-radius:50%;display:grid;place-items:center;width:84px;height:84px;font-size:23px}
+.progress .stack{gap:22px}
+.stack{gap:12px}
+.progress p{margin:5px 0;font-size:15px;font-weight:600}
+.progress .mini{margin-top:20px;width:100%}
+.page{max-width:850px;margin:auto}
+.page h1{font-size:31px;margin:18px 0}
+.actions{flex-wrap:wrap;gap:12px;margin:20px 0}
+.english{font-size:clamp(23px,3vw,32px);line-height:1.5;font-weight:750;margin:12px 0;overflow-wrap:anywhere}
+.card p{margin:10px 0}
+.tag{color:#117c51;font-weight:bold}
+.example{background:#eef9f0;border-radius:15px;padding:17px;margin:16px 0}
+.example b{font-size:21px}
+.phrase{border-bottom:1px solid #e3ebe5;padding:10px 0}
+.choice{display:block;text-align:left;width:100%;background:white;border:2px solid #dae6dd;border-radius:14px;padding:14px 20px;font-size:19px;margin:11px 0}
+.choice:hover{border-color:#349e6a}
+.good,.bad{padding:15px 18px;border-radius:14px;margin-top:16px;background:#e1f8e5;color:#175e40}
+.bad{background:#fff0e6;color:#873b16}
+input,select{padding:12px;border:1px solid #c7dbd0;border-radius:12px;background:#fff;max-width:100%}
+input{width:100%}
+.scores{gap:11px;margin:15px 0}
+.team{flex:1;padding:10px 4px;text-align:center;border-radius:16px;background:#e3f4e7}
+.team:nth-child(2){background:#e0edfc}
+.team:nth-child(3){background:#fff1cc}
+.team:nth-child(4){background:#f6e0ef}
+.team b{font-size:28px;margin:0 9px}
+.team button{font-size:22px;padding:3px 12px;background:#ffffffad;border-radius:10px}
+.picture{width:44%;border-radius:17px}
+.hide{background:#132e2a;color:white;text-align:center;display:grid;place-content:center;min-height:265px;border-radius:20px;padding:25px}
+.hide p{font-size:21px}
+.game .english{font-size:clamp(25px,3vw,40px)}
+.reset{font-size:13px;color:#63746e;text-decoration:underline}
+.wide{width:100%}
+.sound{color:#167f53;vertical-align:middle}
+.subtitle{font-size:16px;color:#47635a}
+.hero .btn{min-width:200px}
+.game .card{margin:12px 0}
+.hint{font-size:17px;color:#526b61}
+.nav svg{width:20px}
+details{margin:14px 0}
+summary{cursor:pointer;font-weight:bold}
+.speak{font-size:18px}
+.lead{margin:10px 0 20px}
+.center{text-align:center}
+.game:fullscreen{background:#f7faf6;padding:25px;overflow:auto}
+.hero .btn svg{margin-left:10px}
+
+@media(max-width:920px){.nav{padding:9px 11px}
+.wrap{height:auto;padding:15px 0 10px;flex-wrap:wrap}
+nav{order:3;width:100%;justify-content:space-between;gap:0;margin-top:13px}
+.grid{gap:18px;grid-template-columns:1.6fr 1fr}
+.progress .stack{flex-wrap:wrap}
+.hero p{max-width:55%}
+.tile{gap:10px;padding:14px}
+.brand{font-size:25px}
+.mas{bottom:20%}
+}
+
+@media(max-width:710px){main{padding:18px 0 40px}
+.hero{padding:24px 20px;min-height:270px;border-radius:21px}
+.hero h1{font-size:38px}
+.hero p{font-size:14px;max-width:56%;margin-bottom:20px}
+.hero .btn{font-size:15px;min-width:0;padding:11px 15px}
+.mas{width:27%;right:16%;bottom:31%}
+.mas.b{width:18%;right:2%;bottom:29%}
+.spark{font-size:25px}
+.spark.s2{display:none}
+.hill{bottom:-30%}
+.grid{display:block;margin-top:22px}
+.nav{font-size:13px;padding:8px 6px;gap:4px;flex-direction:column}
+.badge{width:46px;height:46px;border-radius:13px}
+.badge svg{width:26px;height:26px}
+.tile strong{font-size:17px}
+.tile small,.tile .num{font-size:12px}
+.tile .num{min-width:41px}
+.tile{min-height:88px}
+.tile>.ico{width:16px}
+.card{padding:18px}
+h2{font-size:20px}
+.team button{font-size:19px;padding:2px 7px}
+.team b{display:block}
+.picture{width:100%;max-height:220px;object-fit:contain}
+.stage{flex-direction:column}
+.scores{gap:5px}
+.btn{font-size:15px;padding:11px 14px}
+.page h1{font-size:25px}
+.progress .stack{flex-wrap:nowrap}
+.brand img{height:38px}
+.xp{font-size:14px}
+.game .flex{flex-wrap:wrap}
+}
+
+.visual{margin:20px 0;gap:20px}
+.visual img{width:36%;border-radius:16px}
+.visual b{font-size:19px}
+@media(max-width:560px){.visual{align-items:flex-start;flex-direction:column}
+.visual img{width:100%;max-height:180px;object-fit:contain}
+.hero h1{font-size:35px}
+.nav{min-width:42px}
+.hero .btn{font-size:14px}
+.hero .btn svg{margin-left:0}
+.hero p{min-height:68px}
+.mas{bottom:35%}
+.mas.b{bottom:34%}
+}
+
+[hidden]{display:none!important}
